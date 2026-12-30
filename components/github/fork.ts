@@ -26,7 +26,6 @@ export class Fork extends ComponentResource {
 				// GitHub defaults for forked repos
 				allowMergeCommit: true,
 				allowRebaseMerge: true,
-				deleteBranchOnMerge: false,
 				hasIssues: false,
 				hasProjects: true,
 				hasWiki: true,
